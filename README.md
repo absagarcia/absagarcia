@@ -64,6 +64,6 @@ A customizable Flutter package published on **[pub.dev](https://pub.dev/packages
 - **X / Twitter:** [@absa_garcia](https://twitter.com/absa_garcia)
 - **Instagram:** [@eliecer_coding](https://www.instagram.com/eliecer_coding/)
 
-<a href="https://www.buymeacoffee.com/eliecerabsalongarcia" target="_blank">
+<a href="https://buymeacoffee.com/absalongarcia" target="_blank">
   <img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me A Coffee" height="41" width="174">
 </a>
